@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "tickmanipulator:block/tick_accelerator_block"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures":  {
+    "all": "tickmanipulator:block/tick_accelerator_block"
+  }
+}
