@@ -1,0 +1,29 @@
+# Main Class
+cpw.mods.bootstraplauncher.BootstrapLauncher
+
+# NeoForge Run-Type Program Arguments
+--launchTarget
+forgedatadev
+--assetIndex
+17
+--assetsDir
+/Users/pepitokun/.gradle/caches/neoformruntime/assets
+--gameDir
+.
+--fml.fmlVersion
+4.0.45
+--fml.mcVersion
+1.21.1
+--fml.neoForgeVersion
+21.1.268
+--fml.neoFormVersion
+20240808.144430
+
+# User Supplied Program Arguments
+--mod
+tickmanipulator
+--all
+--output
+/Users/pepitokun/Downloads/Tick-Manipulator/src/generated/resources
+--existing
+/Users/pepitokun/Downloads/Tick-Manipulator/src/main/resources

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:netherite_block"
+    },
+    "C": {
+      "item": "minecraft:amethyst_block"
+    },
+    "D": {
+      "item": "minecraft:clock"
+    }
+  },
+  "pattern": [
+    "BCB",
+    "CDC",
+    "BCB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "tickmanipulator:tickclock"
+  }
+}
